@@ -66,5 +66,5 @@ dependencies {
     implementation("com.google.guava:guava:33.8.0-android")
     testImplementation("junit:junit:4.13.2")
     // Vraie implémentation d'org.json pour les tests unitaires (celle d'android.jar n'est qu'une coquille vide).
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
 }
